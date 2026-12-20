@@ -123,6 +123,7 @@ IAPR TC22 · Reproducible Research in Pattern Recognition
   - Applied Computational Intelligence and Soft Computing -- Reviewer
 - Conference:
 
+  - CVPR 2027 -- Reviewer
   - ISCAS 2027 -- Reviewer
   - ICASSP 2027 -- Reviewer
   - BMVC 2026 -- Reviewer
