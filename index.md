@@ -59,6 +59,7 @@ A compact research log: ⚙️ **efficient AI / hardware**, 🖥️ **GUI agents
 
 <div class="news-recent" markdown="1">
 
+- ⚙️ **Dec 2026**: **ESPA**, our on-device AI assistant that runs trillion-parameter LLMs locally on laptops and phones, is now open source. [[Paper](https://arxiv.org/abs/2612.29160)] [[Code](https://github.com/DAGroup-PKU/ESPA)] [[Project](https://dagroup-pku.github.io/ESPAxLUMI.github.io/)]
 - ⚙️ **Oct 2026**: **TernScope: Model-Hardware Co-Design for Efficient Ternary Endoscopic Segmentation** is now available on arXiv, featuring W2A8 ternary quantization and an **88.46% reduction in compute-array area**. [[Preprint](https://arxiv.org/abs/2610.29617)] [[Code](https://github.com/ReaganWu/TernScope)]
 - ⚙️ **Oct 2026**: **AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models** is now available on arXiv, achieving **92.7% LIBERO success at W3** and up to **6.10× model compression**. [[Preprint](https://arxiv.org/abs/2610.33074)] [[Code](https://github.com/Qiuxu00/AGQ)]
 - ⚙️ **Oct 2026**: Our paper, “**VAULT: A Secure FPGA Inference Accelerator for RRAM-Inspired Biomedical Edge Intelligence**,” has been accepted for an oral presentation at the IEEE International Conference on Microelectronics (**ICM 2026**). VAULT explores an RRAM-inspired approach to enhancing the security of FPGA-based biomedical image segmentation at the edge.
