@@ -6,6 +6,9 @@ title: Publications
 
 > (†: equal contribution, ~: corresponding author)
 
+## Preprint
+- [TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose](https://arxiv.org/abs/2612.44071)<br>*Arxiv*<br>**Zhuoyu Wu**, Wenhui Ou, Yixing Zhang, Dongjun Wu, Xuhong Qiu, Jiachi Zhang, Pei-Sze Tan, Mingze Sun, Yu Sen To, Wenqi Fang, Dong Liu, Chuan Qin, Heshan Li
+
 ## Conference Paper
 - [LiteUAV-DETR: Scale-Aware Feature Routing for Real-Time UAV Detection](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=iAdEypoAAAAJ&sortby=pubdate&citation_for_view=iAdEypoAAAAJ:4DMP91E08xMC)<br>*BMVC'26*<br>Mingze Sun, **Zhuoyu Wu**, Pei-Sze Tan, Jit Yan Lim, Raphaël C.-W. Phan, Shu-Min Leong
 

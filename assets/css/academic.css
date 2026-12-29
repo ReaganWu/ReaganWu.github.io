@@ -71,7 +71,7 @@ body.page { background:#f6f8f8; color:var(--ink); font-family:system-ui,-apple-s
 /* Let the research log use more of the desktop reading area. */
 .profile-page #main { max-width:1280px; grid-template-columns:160px minmax(0,1fr); gap:40px; }
 .scroll-hint { color:var(--muted); font-size:14px; display:flex; justify-content:space-between; gap:16px; }
-.news-panel { max-height:620px; overflow-y:scroll; scrollbar-gutter:stable; scrollbar-color:#688b8f #edf3f3; overscroll-behavior-y:contain; border:1px solid #bdcfd1; border-radius:10px; padding:4px 24px 16px; margin:0 -16px; background:#f8fbfb; -webkit-overflow-scrolling:touch; }
+.news-panel { max-height:clamp(620px,85vh,780px); overflow-y:scroll; scrollbar-gutter:stable; scrollbar-color:#688b8f #edf3f3; overscroll-behavior-y:contain; border:1px solid #bdcfd1; border-radius:10px; padding:4px 24px 16px; margin:0 -16px; background:#f8fbfb; -webkit-overflow-scrolling:touch; }
 .news-panel:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
 .news-panel::-webkit-scrollbar { width:12px; }
 .news-panel::-webkit-scrollbar-track { background:#edf3f3; border-radius:10px; }
@@ -84,7 +84,7 @@ body.page { background:#f6f8f8; color:var(--ink); font-family:system-ui,-apple-s
 .page .project-card p { font-size:15px; line-height:1.7; }
 .project-paper { margin-top:auto; font-size:14px; font-weight:600; }
 @media(max-width:900px) { .profile-page #main { grid-template-columns:140px minmax(0,1fr); gap:28px; } .project-grid { grid-template-columns:1fr; } }
-@media(max-width:650px) { .news-panel { max-height:520px; max-height:min(65svh,520px); margin:0 -8px; padding:0 14px 12px; } .project-card { padding:20px; } }
+@media(max-width:650px) { .news-panel { max-height:560px; max-height:min(75svh,620px); margin:0 -8px; padding:0 14px 12px; } .project-card { padding:20px; } }
 @media print { .news-panel { max-height:none; overflow:visible; } .section-nav,.skip-link,.scroll-hint { display:none; } .project-card { break-inside:avoid; } }
 .profile-page .navigation-wrapper,.profile-page .footer-wrap footer { max-width:1280px; }
 
@@ -113,13 +113,4 @@ body.page { background:#f6f8f8; color:var(--ink); font-family:system-ui,-apple-s
 .page .committee-role h3 { margin:0 0 8px; font-size:22px; line-height:1.35; }
 .page .committee-role p { margin:0; font-size:16px; }
 @media(max-width:650px) { .committee-role { padding:18px; } .page .committee-role h3 { font-size:20px; } .page .committee-role p { font-size:15px; } }
-.news-recent ul { margin-bottom:8px; }
-.news-archive { margin-top:12px; }
-.news-archive > summary { cursor:pointer; font-size:15px; font-weight:600; color:var(--accent); padding:8px 0; }
-.news-archive[open] > summary { margin-bottom:12px; }
 .page .personal-note { color:var(--muted); font-size:15px; }
-@media print { .news-archive .news-panel { max-height:none; overflow:visible; } }
-.news-archive > summary { list-style:none; }
-.news-archive > summary::-webkit-details-marker { display:none; }
-.news-archive > summary::before { content:"▸ "; }
-.news-archive[open] > summary::before { content:"▾ "; }

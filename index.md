@@ -57,8 +57,11 @@ Three questions run through my work:
 
 A compact research log: ⚙️ **efficient AI / hardware**, 🖥️ **GUI agents**, and 🎓 **personal milestones**.
 
-<div class="news-recent" markdown="1">
+<div class="news-panel" role="region" aria-label="News and updates" tabindex="0" markdown="1">
 
+### 2026
+
+- ⚙️ **Dec 2026**: **TouchOrPose**, our benchmark that tests whether vision-to-touch models see force or only hand pose, is now on arXiv, with code and a live demo. [[Paper](https://arxiv.org/abs/2612.44071)] [[Code](https://github.com/ReaganWu/TouchOrPose)] [[Project](https://reaganwu.github.io/TouchOrPose/)] [[Demo](https://huggingface.co/spaces/ReaganWZY/TouchOrPose-demo)]
 - ⚙️ **Dec 2026**: **ESPA**, our on-device AI assistant that runs trillion-parameter LLMs locally on laptops and phones, is now open source. [[Paper](https://arxiv.org/abs/2612.29160)] [[Code](https://github.com/DAGroup-PKU/ESPA)] [[Project](https://dagroup-pku.github.io/ESPAxLUMI.github.io/)]
 - ⚙️ **Oct 2026**: **TernScope: Model-Hardware Co-Design for Efficient Ternary Endoscopic Segmentation** is now available on arXiv, featuring W2A8 ternary quantization and an **88.46% reduction in compute-array area**. [[Preprint](https://arxiv.org/abs/2610.29617)] [[Code](https://github.com/ReaganWu/TernScope)]
 - ⚙️ **Oct 2026**: **AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models** is now available on arXiv, achieving **92.7% LIBERO success at W3** and up to **6.10× model compression**. [[Preprint](https://arxiv.org/abs/2610.33074)] [[Code](https://github.com/Qiuxu00/AGQ)]
@@ -66,16 +69,6 @@ A compact research log: ⚙️ **efficient AI / hardware**, 🖥️ **GUI agents
 - ⚙️ **Aug 2026**: Two papers were accepted by **BMVC 2026**: **LiteUAV-DETR**, which studies scale-aware feature routing for real-time UAV detection, and **Motion-Equivariant Pseudo-Video Augmentation**, which targets video-style generalization from a single static polyp dataset. [[LiteUAV-DETR](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=iAdEypoAAAAJ&sortby=pubdate&citation_for_view=iAdEypoAAAAJ:4DMP91E08xMC)] [[Pseudo-Video Augmentation](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=iAdEypoAAAAJ&sortby=pubdate&citation_for_view=iAdEypoAAAAJ:aqlVkmm33-oC)]
 - 🏅 **Aug 2026**: **DepthPolyp** received the **ICPR 2026 Reproducible Research in Pattern Recognition (RRPR) Badge**, following a separate positive peer-review evaluation of its reproducibility, transparency, code, and data availability. [[Badge Criteria](https://icpr2026.org/rrprBadges.html)] [[Paper](https://arxiv.org/abs/2605.16519)] [[Code](https://github.com/ReaganWu/DepthPolyp)]
 - 🎓 **Aug 2026**: I was selected as a recipient of the **IEEE Computer Society WEIGD Student Support Fund**, as one of 502 selected applicants. [[Award](https://www.computer.org/volunteering/awards/scholarships/weigd-student-fund)]
-
-</div>
-
-<details class="news-archive">
-<summary>Earlier updates · Aug 2026 – Apr 2023</summary>
-
-<div class="news-panel" role="region" aria-label="Earlier news and updates" tabindex="0" markdown="1">
-
-### 2026
-
 - ⚙️ **Aug 2026**: **Lightweight Polyp Segmentation via a Gain-Aware Prediction-Space Recursive Controller** was accepted by **ICONIP 2026** as a **Poster** paper. The work introduces a compact, host-portable controller that recursively refines backbone logits with minimal deployment overhead. [[Preprint](https://arxiv.org/abs/2607.03062)] [[Code](https://github.com/tyui99/Gain-Aware-Prediction-Space-Recursive-Controller)]
 - ⚙️ **Aug 2026**: **RoiMAM** was accepted by **APSIPA ASC 2026**. This work proposes a region-of-interest medical attention mechanism for efficient vision-language understanding, enabling compact yet effective medical visual question answering. [[Preprint](https://arxiv.org/abs/2605.15561)]
 - ⚙️ **Aug 2026**: **RIGS-Refiner** was accepted by **APSIPA ASC 2026**. This work introduces a lightweight prediction-space refinement framework for robust colonoscopy polyp segmentation, improving segmentation quality with minimal computational overhead. [[Preprint](https://arxiv.org/abs/2607.03058)] [[Code](https://github.com/tyui99/RIGS-Refiner)]
@@ -102,7 +95,6 @@ A compact research log: ⚙️ **efficient AI / hardware**, 🖥️ **GUI agents
 - ⚙️ **Apr 2023**: **COMPACT** was presented at **DATE 2023**, focusing on precision-adjustable nonlinear activation acceleration. [[Paper](https://ieeexplore.ieee.org/document/10137019/)]
 
 </div>
-</details>
 
 ---
 
